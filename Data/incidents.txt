@@ -1,0 +1,4 @@
+101|General Complaint|2|5|Assigned|204
+102|Fire Emergency|5|2|Assigned|202
+103|Life-Threatening Medical Emergency|3|1|Completed|201
+104|Major Traffic Accident|8|3|Assigned|203

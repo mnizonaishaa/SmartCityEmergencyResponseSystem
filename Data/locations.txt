@@ -1,0 +1,20 @@
+1|Central Hospital
+2|City Market
+3|Main Bus Station
+4|Fire Station
+5|University
+6|Police Headquarters
+7|Airport
+8|Railway Station
+9|Shopping Mall
+10|Residential Area A
+11|Residential Area B
+12|Industrial Zone
+13|Community Clinic
+14|Sports Complex
+15|City Hall
+16|Water Plant
+17|Power Station
+18|Harbor
+19|Emergency Control Center
+20|North Park

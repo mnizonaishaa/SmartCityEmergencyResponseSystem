@@ -1,0 +1,5 @@
+201|Ambulance|3|1
+202|Fire Truck|4|0
+203|Police Car|6|0
+204|Ambulance|13|0
+205|Rescue Van|19|1
